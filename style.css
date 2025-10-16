@@ -1,0 +1,99 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  color: rgb(0, 0, 0);
+}
+
+:root {
+  font-size: 62.5%;
+}
+
+body {
+  background: oklch(54.225% 0.10871 168.019);
+  font-size: 1.6rem;
+}
+
+#page {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+header {
+  padding-block: 2rem;
+}
+
+fieldset {
+  margin-bottom: 2rem;
+  padding: 2rem;
+  border-radius: 1rem;
+  border: 1px solid #ccc;
+}
+
+.informacoes-pessoais div {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 2rem;
+  margin-top: 0.7rem;
+  padding: 1rem 1.6rem;
+  border-radius: 7rem;
+  border: none;
+  outline: 2px solid oklch(11.338% 0.04956 283.053);
+}
+
+.informacoes-pessoais input:focus {
+  outline: 2px solid oklch(61.338% 0.04956 283.053);
+}
+
+input::placeholder {
+  color: oklch(70% 0.05 283.053);
+}
+
+input[type="file"] {
+  color: #c9d0c9;
+}
+
+.gostos > div {
+  margin-bottom: 1.5rem;
+}
+
+.gostos select {
+  padding: 1rem;
+  border-radius: 1rem;
+  border: none;
+  outline: none;
+}
+
+.gostos > div:nth-of-type(5) {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.gostos textarea {
+  max-width: 30rem;
+}
+
+button {
+  padding: 1rem;
+  width: 18rem;
+  background: oklch(61.338% 0.04956 283.053);
+  border-radius: 1rem;
+  border: none;
+  color: #36493b;
+  margin-bottom: 2rem;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.4s;
+}
+
+button:hover {
+  background: oklch(69.6% 0.17 162.48);
+}
+
+@media (max-width: 760px) {
+  body {
+    padding-inline: 1rem;
+  }
+}
